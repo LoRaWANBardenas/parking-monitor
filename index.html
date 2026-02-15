@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control de Parking - WiFi Sniffer</title>
+    <style>
+        body { font-family: sans-serif; background-color: #1a1b1e; color: white; text-align: center; padding: 20px; }
+        .container { max-width: 600px; margin: auto; background: #22252b; padding: 20px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); }
+        h1 { color: #38a1f3; font-size: 1.5rem; }
+        .status { margin-bottom: 20px; font-size: 0.9rem; color: #8e8e8e; }
+        iframe { border: none; border-radius: 8px; width: 100%; height: 300px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Ocupación en Tiempo Real</h1>
+        <p class="status">Dispositivo: Heltec LoRa 32 V2 (Parking 01)</p>
+        
+        <iframe src="http://164.90.219.245:3000/d-solo/a5987df6-74c1-4bf2-89cd-72c0af3d6c7e/wifis?orgId=1&from=now-1h&to=now&timezone=browser&refresh=10s&panelId=1"></iframe>
+        
+        <p style="margin-top:20px; font-size: 0.8rem;">La gráfica se actualiza automáticamente cada 10 segundos.</p>
+    </div>
+</body>
+</html>
